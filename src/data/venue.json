@@ -1,0 +1,34 @@
+{
+  "heading": {
+    "en": "Where we’re watching",
+    "ar": "أين سنشاهد"
+  },
+  "name": {
+    "en": "The Saleh Garden",
+    "ar": "حديقة آل صالح"
+  },
+  "location": {
+    "en": "Ain Saadeh, Metn",
+    "ar": "عين سعادة، المتن"
+  },
+  "description": {
+    "en": "A fictional family garden with a big outdoor screen, string lights, sofas on the grass and a speaker loud enough for every goal.",
+    "ar": "حديقة عائلية خيالية فيها شاشة كبيرة في الهواء الطلق، وأضواء معلّقة، وكنبات على العشب، ومكبّر صوت يكفي لكل هدف."
+  },
+  "image": {
+    "src": "/images/garden-screen.webp",
+    "alt": {
+      "en": "An outdoor screen in a garden at night with string lights and a sofa",
+      "ar": "شاشة في حديقة ليلاً مع أضواء معلّقة وكنبة"
+    }
+  },
+  "mapsUrl": "",
+  "parking": {
+    "en": "Park along the street. The gate stays open until midnight.",
+    "ar": "اركنوا على جانب الشارع. البوابة تبقى مفتوحة حتى منتصف الليل."
+  },
+  "accessibility": {
+    "en": "Step-free garden entrance, with supportive seating near the screen.",
+    "ar": "مدخل إلى الحديقة من دون درجات، ومقاعد مريحة قرب الشاشة."
+  }
+}

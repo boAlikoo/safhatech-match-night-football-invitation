@@ -1,0 +1,16 @@
+{
+  "primary": "#151a18",
+  "secondary": "#176b45",
+  "accent": "#c9f36a",
+  "coral": "#125a3a",
+  "background": "#f5f4ec",
+  "surface": "#e9e8dd",
+  "text": "#151a18",
+  "border": "#d3d2c4",
+  "headingFont": "\"Archivo\", \"Arial Narrow\", sans-serif",
+  "bodyFont": "\"Archivo\", system-ui, sans-serif",
+  "arabicFont": "\"Cairo\", system-ui, sans-serif",
+  "contentWidth": "80rem",
+  "gutter": "clamp(1.1rem,4.5vw,4.5rem)",
+  "botanical": "/images/pitch-lines.svg"
+}

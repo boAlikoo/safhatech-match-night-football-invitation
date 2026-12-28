@@ -1,0 +1,75 @@
+{
+  "id": "omar-match-night",
+  "initials": {
+    "en": "OS",
+    "ar": "ع ص"
+  },
+  "logo": null,
+  "name": {
+    "en": "Omar Saleh",
+    "ar": "عمر صالح"
+  },
+  "hosts": {
+    "en": "Hosted by Omar & Rana",
+    "ar": "يستضيفكم عمر ورنا"
+  },
+  "type": {
+    "en": "Match night",
+    "ar": "سهرة المباراة"
+  },
+  "heading": {
+    "en": "The final. Big screen. Your seat is saved.",
+    "ar": "النهائي. شاشة كبيرة. ومقعدك محجوز."
+  },
+  "message": {
+    "en": "One match. One night. All together. The final is on, the garden screen is up and the snacks are already planned. Bring your loudest voice, your lucky shirt and whoever you love watching football with.",
+    "ar": "مباراة واحدة. ليلة واحدة. وكلّنا معاً. النهائي الليلة، والشاشة منصوبة في الحديقة، والأكل جاهز في البال. أحضروا أعلى صوت عندكم، وقميص الحظّ، ومن تحبّون مشاهدة الكرة معه."
+  },
+  "cta": {
+    "en": "Save my seat",
+    "ar": "احجز مقعدي"
+  },
+  "localDateTime": "2027-07-18T21:00",
+  "timezone": "Asia/Beirut",
+  "pastMessage": {
+    "en": "Kick-off! The game has started. Get in here.",
+    "ar": "انطلقت المباراة! تعالوا بسرعة."
+  },
+  "celebrationTitle": {
+    "en": "How the night plays out",
+    "ar": "كيف ستسير السهرة"
+  },
+  "celebrationIntro": {
+    "en": "Doors open an hour before kick-off so nobody misses the build-up. Food at half-time, a big screen in the garden, and we stay for extra time if it comes to that.",
+    "ar": "نفتح الباب قبل ساعة من صافرة البداية كي لا يفوت أحداً شيء. الأكل بين الشوطين، والشاشة الكبيرة في الحديقة، وإن وصلنا إلى الأشواط الإضافية فنحن باقون."
+  },
+  "rsvpIntro": {
+    "en": "Tell us you’re coming so we can save you a seat with a clear view of the screen.",
+    "ar": "أخبرونا إن كنتم قادمين لنحجز لكم مقعداً يطلّ على الشاشة مباشرة."
+  },
+  "closing": {
+    "en": "See you before kick-off,",
+    "ar": "نراكم قبل صافرة البداية،"
+  },
+  "personalPhoto": {
+    "src": "/images/goal-celebration.webp",
+    "alt": {
+      "en": "Friends jumping up from the sofa to celebrate a goal",
+      "ar": "أصدقاء يقفزون عن الكنبة احتفالاً بهدف"
+    }
+  },
+  "heroFallback": {
+    "src": "/images/floodlit-ball.webp",
+    "alt": {
+      "en": "A football beside the goal under floodlights at night",
+      "ar": "كرة قدم قرب المرمى تحت الأضواء الكاشفة ليلاً"
+    }
+  },
+  "celebrationPhoto": {
+    "src": "/images/nervous-minute.webp",
+    "alt": {
+      "en": "Friends on the sofa watching a tense moment of the match",
+      "ar": "أصدقاء على الكنبة يتابعون لحظة متوتّرة من المباراة"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "doors",
+    "time": "20:00",
+    "title": {
+      "en": "Doors open",
+      "ar": "فتح الأبواب"
+    },
+    "description": {
+      "en": "Find a seat, grab a drink, make your prediction",
+      "ar": "اختاروا مقاعدكم، وخذوا مشروباً، وسجّلوا توقّعاتكم"
+    },
+    "order": 1,
+    "visible": true
+  },
+  {
+    "id": "kick-off",
+    "time": "21:00",
+    "title": {
+      "en": "Kick-off",
+      "ar": "صافرة البداية"
+    },
+    "description": {
+      "en": "Phones down, eyes on the screen",
+      "ar": "الهواتف جانباً، والعيون على الشاشة"
+    },
+    "order": 2,
+    "visible": true
+  },
+  {
+    "id": "half-time",
+    "time": "21:50",
+    "title": {
+      "en": "Half-time food",
+      "ar": "أكل بين الشوطين"
+    },
+    "description": {
+      "en": "Pizza and manakish straight from the oven",
+      "ar": "بيتزا ومناقيش طازجة من الفرن"
+    },
+    "icon": "dinner",
+    "order": 3,
+    "visible": true
+  },
+  {
+    "id": "final-whistle",
+    "time": null,
+    "title": {
+      "en": "Final whistle",
+      "ar": "صافرة النهاية"
+    },
+    "description": {
+      "en": "Celebrate or console. Either way, music.",
+      "ar": "احتفال أو مواساة. وفي الحالتين، موسيقى."
+    },
+    "icon": "music",
+    "order": 4,
+    "visible": true
+  }
+]

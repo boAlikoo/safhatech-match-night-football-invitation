@@ -1,0 +1,62 @@
+[
+  {
+    "id": "night-pitch",
+    "src": "/images/night-pitch.webp",
+    "alt": {
+      "en": "Players on a floodlit pitch at night",
+      "ar": "لاعبون على ملعب مضاء ليلاً"
+    },
+    "caption": {
+      "en": "Under the lights",
+      "ar": "تحت الأضواء"
+    }
+  },
+  {
+    "id": "half-time-toast",
+    "src": "/images/half-time-toast.webp",
+    "alt": {
+      "en": "Friends raising a toast over pizza on the coffee table",
+      "ar": "أصدقاء يرفعون نخباً فوق البيتزا على الطاولة"
+    },
+    "caption": {
+      "en": "Half-time toast",
+      "ar": "نخب بين الشوطين"
+    }
+  },
+  {
+    "id": "pizza-and-penalties",
+    "src": "/images/pizza-and-penalties.webp",
+    "alt": {
+      "en": "Friends holding pizza and a football, watching nervously",
+      "ar": "أصدقاء يحملون البيتزا والكرة ويتابعون بتوتّر"
+    },
+    "caption": {
+      "en": "Pizza and penalties",
+      "ar": "بيتزا وركلات جزاء"
+    }
+  },
+  {
+    "id": "pre-match-chat",
+    "src": "/images/pre-match-chat.webp",
+    "alt": {
+      "en": "Friends chatting on the sofa before the match",
+      "ar": "أصدقاء يتحدّثون على الكنبة قبل المباراة"
+    },
+    "caption": {
+      "en": "Pre-match predictions",
+      "ar": "توقّعات ما قبل المباراة"
+    }
+  },
+  {
+    "id": "full-time-selfie",
+    "src": "/images/full-time-selfie.webp",
+    "alt": {
+      "en": "Friends taking a selfie together after the match",
+      "ar": "أصدقاء يلتقطون صورة سيلفي بعد المباراة"
+    },
+    "caption": {
+      "en": "Full-time photo",
+      "ar": "صورة نهاية المباراة"
+    }
+  }
+]
